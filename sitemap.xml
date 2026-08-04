@@ -2,8 +2,26 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://georme.com/</loc>
-    <lastmod>2026-05-25</lastmod>
+    <lastmod>2026-08-04</lastmod>
     <priority>1.0</priority>
+  </url>
+
+  <url>
+    <loc>https://georme.com/energia-fotovoltaica.html</loc>
+    <lastmod>2026-08-04</lastmod>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://georme.com/inspeccion-industrial.html</loc>
+    <lastmod>2026-08-04</lastmod>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://georme.com/consultoria-gis.html</loc>
+    <lastmod>2026-08-04</lastmod>
+    <priority>0.8</priority>
   </url>
 
   <url>

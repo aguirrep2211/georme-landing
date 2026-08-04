@@ -138,7 +138,10 @@ const journey = {
 };
 
 function trackEvent(name, parameters = {}) {
-  if (!window.GeoRMeConsent || window.GeoRMeConsent.get() !== "accepted") return;
+  if (window.GeoRMeAnalytics) {
+    window.GeoRMeAnalytics.track(name, parameters);
+  }
+  if (!window.GeoRMeConsent || window.GeoRMeConsent.get() !== "accepted" || !window.gtag) return;
   window.gtag("event", name, parameters);
 }
 
@@ -228,10 +231,21 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
-  document.querySelectorAll('a[href="#contacto"]').forEach((link) => {
+  document.querySelectorAll('a[href="#contacto"], a[href="#consulta"]').forEach((link) => {
     link.addEventListener("click", () => {
       trackEvent("contact_cta_click", { link_text: link.textContent.trim() });
     });
+  });
+
+  document.querySelectorAll("[data-preserve-query]").forEach((link) => {
+    const currentQuery = window.location.search;
+    if (!currentQuery) return;
+
+    const url = new URL(link.getAttribute("href"), window.location.origin);
+    if (url.origin !== window.location.origin || url.search) return;
+
+    url.search = currentQuery;
+    link.href = `${url.pathname}${url.search}${url.hash}`;
   });
 
   document.querySelectorAll('a[href*="linkedin.com"]').forEach((link) => {
@@ -264,9 +278,12 @@ document.addEventListener("DOMContentLoaded", () => {
       trackEvent("form_start", { form_name: "contact" });
     });
 
-    form.querySelector("#service").addEventListener("change", (event) => {
-      trackEvent("service_interest", { service: event.target.value });
-    });
+    const serviceInput = form.querySelector("#service");
+    if (serviceInput) {
+      serviceInput.addEventListener("change", (event) => {
+        trackEvent("service_interest", { service: event.target.value });
+      });
+    }
 
     form.addEventListener("submit", async (event) => {
       event.preventDefault();
@@ -326,6 +343,10 @@ document.addEventListener("DOMContentLoaded", () => {
         }
 
         form.reset();
+        trackEvent("form_submit", {
+          service: payload.service,
+          source: attribution.utm_source || "direct"
+        });
         trackEvent("generate_lead", {
           service: payload.service,
           source: attribution.utm_source || "direct"

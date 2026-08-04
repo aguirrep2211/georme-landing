@@ -36,8 +36,9 @@
       banner.innerHTML = `
         <div class="cookie-banner-content">
           <p>
-            Utilizamos cookies analíticas de Google, únicamente con tu permiso,
-            para conocer el uso agregado de la web y mejorar nuestros servicios.
+            Utilizamos analítica propia y cookies analíticas de Google, únicamente
+            con tu permiso, para conocer el uso agregado de la web y mejorar
+            nuestros servicios.
           </p>
           <div class="cookie-banner-actions">
             <a href="/cookies.html">Más información</a>
