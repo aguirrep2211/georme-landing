@@ -83,6 +83,10 @@ main {
   padding-top: var(--header-expanded-height);
 }
 
+.legal-page {
+  padding-top: 0;
+}
+
 .section {
   padding: 96px 24px;
 }
@@ -1275,6 +1279,16 @@ textarea {
 /* Responsive */
 
 @media (max-width: 900px) {
+  :root {
+    --header-expanded-height: 240px;
+    --header-compact-height: 64px;
+  }
+
+  main,
+  .landing-page main {
+    padding-top: var(--header-expanded-height);
+  }
+
   .two-columns,
   .about-layout,
   .contact-layout,
@@ -1295,9 +1309,65 @@ textarea {
   .about-layout {
     gap: 32px;
   }
+
+  .campaign-routes,
+  .landing-grid,
+  .landing-deliverables,
+  .landing-faq-grid {
+    gap: 24px;
+  }
 }
 
 @media (max-width: 720px) {
+  body {
+    line-height: 1.6;
+  }
+
+  .site-header {
+    transition:
+      height 0.28s ease,
+      background 0.25s ease;
+  }
+
+  .navbar {
+    padding: 0 18px;
+  }
+
+  .site-header.expanded .brand-block {
+    width: min(86vw, 420px);
+  }
+
+  .site-header.expanded .logo-main {
+    font-size: clamp(3.1rem, 15vw, 4.8rem);
+    line-height: 1;
+  }
+
+  .site-header.expanded .logo-tagline {
+    margin-top: 6px;
+    font-size: 0.72rem;
+    line-height: 1.35;
+    letter-spacing: 0.06em;
+  }
+
+  .site-header.compact .logo {
+    right: 18px;
+  }
+
+  .site-header.compact .logo-main {
+    font-size: 1.32rem;
+  }
+
+  .site-header.compact .language-switcher {
+    max-width: calc(100vw - 136px);
+    gap: 5px;
+  }
+
+  .site-header.compact .language-switcher button {
+    min-width: 30px;
+    padding: 5px 6px;
+    font-size: 0.68rem;
+  }
+
   .menu-toggle {
     display: block;
     color: var(--color-text);
@@ -1336,15 +1406,25 @@ textarea {
 
   .hero {
     min-height: auto;
-    padding: 64px 18px 56px;
+    padding: 46px 18px 52px;
   }
 
   .hero-content h1 {
-    font-size: clamp(2rem, 9vw, 3.2rem);
+    margin-bottom: 18px;
+    font-size: clamp(1.95rem, 8.6vw, 2.85rem);
+    line-height: 1.12;
+    letter-spacing: 0;
+  }
+
+  .hero-text {
+    font-size: 1rem;
+    line-height: 1.7;
   }
 
   .hero-actions {
+    margin-top: 28px;
     flex-direction: column;
+    gap: 12px;
   }
 
   .hero-actions .btn {
@@ -1352,16 +1432,46 @@ textarea {
   }
 
   .landing-hero {
-    min-height: 460px;
-    padding: 84px 18px 60px;
+    min-height: 420px;
+    padding: 72px 18px 52px;
   }
 
   .landing-hero-content h1 {
-    font-size: clamp(2rem, 9vw, 3.2rem);
+    margin-bottom: 16px;
+    font-size: clamp(1.95rem, 8.6vw, 2.85rem);
+    line-height: 1.12;
+    letter-spacing: 0;
+  }
+
+  .landing-hero-content p {
+    font-size: 1rem;
+    line-height: 1.65;
   }
 
   .section {
-    padding: 72px 18px;
+    padding: 54px 18px;
+  }
+
+  .section-header {
+    margin-bottom: 34px;
+    text-align: left;
+  }
+
+  .section-header h2,
+  .two-columns h2,
+  .about-layout h2,
+  .landing-summary h2,
+  .landing-section-title {
+    font-size: clamp(1.72rem, 7.6vw, 2.35rem);
+    line-height: 1.16;
+    letter-spacing: 0;
+  }
+
+  .section-header p:not(.eyebrow),
+  .about-content p,
+  .landing-summary p {
+    font-size: 1rem;
+    line-height: 1.7;
   }
 
   #servicios.section {
@@ -1370,22 +1480,72 @@ textarea {
   }
 
   .contact-form {
-    padding: 24px;
+    padding: 22px 18px;
+  }
+
+  .contact-card {
+    padding: 24px 20px;
+    gap: 24px;
+  }
+
+  .contact-layout {
+    gap: 18px;
+  }
+
+  input,
+  select,
+  textarea {
+    min-height: 48px;
+    padding: 13px 14px;
+    border-radius: 8px;
   }
 
   .service-panel {
-    min-height: 440px;
+    min-height: auto;
+    align-items: stretch;
   }
 
   .service-panel-content {
-    padding: 56px 18px;
+    padding: 48px 18px;
+  }
+
+  .service-panel-content h3 {
+    max-width: 100%;
+    margin-bottom: 14px;
+    font-size: clamp(1.9rem, 8.4vw, 2.75rem);
+    line-height: 1.12;
+    letter-spacing: 0;
+  }
+
+  .service-panel-content p {
+    font-size: 1rem;
+    line-height: 1.65;
   }
 
   .service-panel-overlay {
-    background: rgba(18, 35, 25, 0.68);
+    background: linear-gradient(
+      0deg,
+      rgba(7, 17, 12, 0.9),
+      rgba(18, 35, 25, 0.72)
+    );
+  }
+
+  .service-panel.has-open-catalog {
+    padding-bottom: 0;
+  }
+
+  .service-panel.has-open-catalog .service-video,
+  .service-panel.has-open-catalog .service-panel-overlay {
+    display: none;
+  }
+
+  .service-panel.has-open-catalog .service-panel-content {
+    padding-top: 44px;
+    padding-bottom: 44px;
   }
 
   .service-tags {
+    margin-top: 20px;
     gap: 8px;
   }
 
@@ -1394,23 +1554,59 @@ textarea {
     font-size: 0.8rem;
   }
 
+  .service-details {
+    margin-top: 20px;
+  }
+
+  .service-details summary {
+    width: 100%;
+    min-height: 46px;
+    padding: 11px 14px;
+    border: 1px solid rgba(255, 255, 255, 0.38);
+    background: rgba(255, 255, 255, 0.1);
+    text-align: center;
+    text-decoration: none;
+  }
+
   .service-catalog-areas {
     grid-template-columns: 1fr;
+    margin-top: 26px;
   }
 
   .service-catalog-content {
-    padding: 20px;
+    padding: 18px;
+    margin-left: -8px;
+    margin-right: -8px;
   }
 
   .service-catalog-card,
   .service-catalog-columns section,
   .service-catalog-process {
-    padding: 20px;
+    padding: 18px;
+  }
+
+  .service-catalog-process {
+    gap: 20px;
+  }
+
+  .service-catalog-content h4 {
+    font-size: clamp(1.45rem, 7vw, 2rem);
+    line-height: 1.18;
+  }
+
+  .service-catalog-card h5 {
+    font-size: 1.22rem;
+  }
+
+  .service-catalog-content ul {
+    gap: 10px;
   }
 
   .service-catalog-closing {
+    padding: 22px 18px;
     align-items: stretch;
     flex-direction: column;
+    gap: 18px;
   }
 
   .service-catalog-closing .btn {
@@ -1418,33 +1614,53 @@ textarea {
   }
 
   .campaign-route {
-    grid-template-rows: 170px 1fr;
+    grid-template-rows: 160px 1fr;
+    box-shadow: 0 12px 28px rgba(31, 77, 54, 0.1);
+  }
+
+  .campaign-route > div,
+  .landing-card,
+  .landing-faq,
+  .landing-deliverable,
+  .landing-process li {
+    padding: 22px 20px;
+  }
+
+  .campaign-route h3,
+  .landing-card h3,
+  .landing-faq h3,
+  .landing-deliverable h3 {
+    font-size: 1.18rem;
   }
 
   .campaign-route .btn {
     width: 100%;
   }
+
+  .about-highlights {
+    display: grid;
+    gap: 8px;
+  }
+
+  .about-highlights span {
+    padding-right: 0;
+    border-right: 0;
+    font-size: 0.82rem;
+    line-height: 1.45;
+  }
 }
 
 @media (max-width: 480px) {
-  .navbar {
-    padding: 0 18px;
+  :root {
+    --header-expanded-height: 210px;
   }
 
   .hero-content h1 {
-    font-size: 2.35rem;
+    font-size: 2rem;
   }
 
   .btn {
     width: 100%;
-  }
-
-  .site-header.expanded .logo-main {
-    font-size: clamp(3rem, 16vw, 4.8rem);
-  }
-
-  .site-header.expanded .logo-tagline {
-    font-size: 0.8rem;
   }
 
   .language-switcher {
@@ -1456,6 +1672,21 @@ textarea {
     padding: 5px 7px;
     font-size: 0.7rem;
   }
+
+  .section {
+    padding-top: 46px;
+    padding-bottom: 46px;
+  }
+
+  .campaign-route,
+  .landing-card,
+  .landing-faq,
+  .landing-deliverable,
+  .contact-card,
+  .contact-form {
+    box-shadow: none;
+  }
+
 }
 
 .cookie-banner {
@@ -1536,5 +1767,23 @@ textarea {
   .cookie-banner-actions {
     width: 100%;
     justify-content: space-between;
+  }
+}
+
+@media (max-width: 480px) {
+  .cookie-banner {
+    max-height: calc(100vh - 24px);
+    overflow-y: auto;
+  }
+
+  .cookie-banner-actions {
+    display: grid;
+    grid-template-columns: 1fr;
+  }
+
+  .cookie-banner-actions a,
+  .cookie-banner-actions button {
+    width: 100%;
+    text-align: center;
   }
 }
