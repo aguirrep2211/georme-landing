@@ -6,12 +6,14 @@ Thumbs.db
 node_modules/
 dist/
 build/
+.astro/
 .cloudflare-dist/
 deploy/.env
 
 # Archivos temporales
 *.tmp
 *.log
+*:Zone.Identifier
 __pycache__/
 *.py[cod]
 
@@ -19,3 +21,6 @@ __pycache__/
 assets/videos/*uhd*.mp4
 assets/videos/*UHD*.mp4
 assets/videos/*original*.mp4
+public/assets/videos/*uhd*.mp4
+public/assets/videos/*UHD*.mp4
+public/assets/videos/*original*.mp4

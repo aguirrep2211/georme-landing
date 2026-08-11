@@ -1,0 +1,129 @@
+---
+import ContactForm from "../components/ContactForm.astro";
+import DocumentHead from "../components/DocumentHead.astro";
+import LandingHeader from "../components/LandingHeader.astro";
+import MarketingScripts from "../components/MarketingScripts.astro";
+import SiteFooter from "../components/SiteFooter.astro";
+
+const { page } = Astro.props;
+---
+
+<!DOCTYPE html>
+<html lang="es">
+  <DocumentHead
+    title={page.title}
+    description={page.description}
+    canonical={page.canonical}
+    image={page.image}
+    ogDescription={page.ogDescription}
+  />
+
+  <body class="landing-page">
+    <LandingHeader />
+
+    <main>
+      <section class="landing-hero">
+        <img src={page.image} alt={page.imageAlt}>
+        <div class="landing-hero-content">
+          <p class="eyebrow">{page.eyebrow}</p>
+          <h1>{page.heading}</h1>
+          <p>{page.intro}</p>
+          <div class="hero-actions">
+            <a href="#consulta" class="btn btn-primary">{page.primaryCta}</a>
+            <a href="/#servicios" class="btn btn-secondary" data-preserve-query>Ver todos los servicios</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="landing-summary">
+          <div>
+            <p class="eyebrow">{page.summaryEyebrow}</p>
+            <h2>{page.summaryTitle}</h2>
+          </div>
+          <p>{page.summaryText}</p>
+        </div>
+      </section>
+
+      <section class="section section-alt">
+        <div class="section-header">
+          <p class="eyebrow">{page.capabilitiesEyebrow}</p>
+          <h2>{page.capabilitiesTitle}</h2>
+        </div>
+        <div class="landing-grid">
+          {page.capabilities.map((item) => (
+            <article class="landing-card">
+              <h3>{item.title}</h3>
+              <p>{item.text}</p>
+            </article>
+          ))}
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-header">
+          <p class="eyebrow">Entregables</p>
+          <h2>{page.deliverablesTitle}</h2>
+        </div>
+        <div class="landing-deliverables">
+          {page.deliverables.map((item) => (
+            <article class="landing-deliverable">
+              <h3>{item.title}</h3>
+              <p>{item.text}</p>
+            </article>
+          ))}
+        </div>
+      </section>
+
+      <section class="section section-alt">
+        <div class="section-header">
+          <p class="eyebrow">Proceso</p>
+          <h2>{page.processTitle}</h2>
+        </div>
+        <ol class="landing-process">
+          {page.process.map((item) => (
+            <li><strong>{item.title}</strong>{item.text}</li>
+          ))}
+        </ol>
+      </section>
+
+      <section class="section">
+        <div class="section-header">
+          <p class="eyebrow">Preguntas frecuentes</p>
+          <h2>{page.faqTitle}</h2>
+        </div>
+        <div class="landing-faq-grid">
+          {page.faqs.map((item) => (
+            <article class="landing-faq">
+              <h3>{item.title}</h3>
+              <p>{item.text}</p>
+            </article>
+          ))}
+        </div>
+      </section>
+
+      <section id="consulta" class="section landing-contact">
+        <div class="section-header">
+          <p class="eyebrow">Consulta técnica</p>
+          <h2>{page.contactTitle}</h2>
+          <p>{page.contactText}</p>
+        </div>
+
+        <div class="contact-layout">
+          <aside class="contact-card" aria-label="Resumen del servicio">
+            <div>
+              <p class="eyebrow">Servicio</p>
+              <h3>{page.serviceName}</h3>
+              <p>{page.serviceSummary}</p>
+            </div>
+          </aside>
+
+          <ContactForm serviceId={page.serviceId} messagePlaceholder={page.messagePlaceholder} />
+        </div>
+      </section>
+    </main>
+
+    <SiteFooter />
+    <MarketingScripts />
+  </body>
+</html>

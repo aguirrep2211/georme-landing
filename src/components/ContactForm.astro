@@ -1,0 +1,32 @@
+---
+const { serviceId, messagePlaceholder } = Astro.props;
+---
+
+<form class="contact-form" action="/api/contact" method="POST">
+  <input type="text" name="website" class="form-honeypot" tabindex="-1" autocomplete="off" aria-hidden="true" />
+  <input id="service" name="service" type="hidden" value={serviceId} />
+
+  <div class="form-row">
+    <label for="name">Nombre</label>
+    <input id="name" name="name" type="text" minlength="2" maxlength="80" required />
+  </div>
+  <div class="form-row">
+    <label for="company">Empresa (opcional)</label>
+    <input id="company" name="company" type="text" maxlength="120" autocomplete="organization" />
+  </div>
+  <div class="form-row">
+    <label for="email">Email</label>
+    <input id="email" name="email" type="email" maxlength="120" required />
+  </div>
+  <div class="form-row">
+    <label for="phone">Teléfono (opcional)</label>
+    <input id="phone" name="phone" type="tel" maxlength="40" autocomplete="tel" />
+  </div>
+  <div class="form-row">
+    <label for="message">Mensaje</label>
+    <textarea id="message" name="message" rows="6" minlength="20" maxlength="2000" required>{messagePlaceholder}</textarea>
+  </div>
+  <button type="submit" class="btn btn-primary">Enviar consulta</button>
+  <p class="form-status" role="status" aria-live="polite" hidden></p>
+  <p class="form-note">Al enviar este formulario aceptas que tus datos sean utilizados únicamente para responder a tu consulta.</p>
+</form>
