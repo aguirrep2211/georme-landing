@@ -1479,6 +1479,12 @@ textarea {
     padding-right: 0;
   }
 
+  /* En móvil se priorizan los paneles principales de servicios. Las tarjetas
+     de campaña duplicaban ese contenido y desplazaban los vídeos hacia abajo. */
+  .campaign-routes-section {
+    display: none;
+  }
+
   .contact-form {
     padding: 22px 18px;
   }
@@ -1501,12 +1507,17 @@ textarea {
   }
 
   .service-panel {
-    min-height: auto;
-    align-items: stretch;
+    min-height: 420px;
+    align-items: center;
   }
 
   .service-panel-content {
-    padding: 48px 18px;
+    padding: 64px 18px;
+  }
+
+  .service-video {
+    display: block;
+    opacity: 1;
   }
 
   .service-panel-content h3 {
