@@ -41,24 +41,24 @@ const serviceCatalogTranslations = {
       cta: "Explica’ns el teu projecte"
     },
     research: {
-      summary: "Conèixer el servei mediambiental",
-      kicker: "Observació i gestió del medi natural",
-      heading: "Lectura tèrmica i espacial per orientar decisions de camp",
-      intro: "Combinem termografia aèria, imatge RGB i cartografia per localitzar indicis, prioritzar inspeccions i documentar canvis en fauna, vegetació, aigua, zones restaurades i superfícies forestals.",
+      summary: "Veure serveis i proves pilot",
+      kicker: "Medi ambient · Visió artificial en fase pilot",
+      heading: "On convé revisar el terreny primer?",
+      intro: "Després d’una repoblació, una clariana pot ser un camí o una zona on les plantes no han arrelat. Analitzem una mostra de l’ortofoto després del vol i preparem un mapa perquè l’equip de camp comprovi què passa a cada punt.",
       areas: [
-        ["Fauna i biodiversitat", "Observació complementària en àrees extenses o de visibilitat limitada.", "Deteccions i zones d’activitat;Prospecció prèvia a actuacions;Suport a censos i gestió cinegètica"],
-        ["Vigilància ambiental", "Detecció primerenca d’anomalies i àrees que requereixen comprovació.", "Punts calents i incidències;Abocaments i anomalies en masses d’aigua;Mapes de prioritat d’inspecció"],
-        ["Hàbitats i restauració", "Seguiment comparable de l’evolució de terrenys i actuacions.", "Revegetació i cobertura vegetal;Aiguamolls, riberes i zones degradades;Comparació entre campanyes"],
-        ["Gestió forestal", "Suport espacial per planificar i documentar treballs sobre el bosc.", "Rodals, pistes i tallafocs;Desbrossaments i tractaments silvícoles;Superfícies tractades i incidències"]
+        ["Fauna i biodiversitat", "Revisem les imatges tèrmiques i contrastem les observacions per sector.", "Recomptes d’animals observats;Control de possibles duplicats;Identificació d’espècies només amb prou evidències"],
+        ["Vigilància ambiental", "Estudiem si la imatge permet distingir residus visibles en superfície.", "Possibles acumulacions de residus;Brossa dispersa si hi ha prou detall;Comprovació dels indicis sobre el terreny"],
+        ["Hàbitats i restauració", "Classifiquem la coberta visible per orientar el mostreig.", "Arbrat, matollar i vegetació herbàcia;Sòl nu i aigua;Comparació de campanyes d’escala i època similars"],
+        ["Gestió forestal", "Localitzem capçades visibles i assenyalem possibles indicis de deteriorament.", "Centres aproximats de les capçades;Possible fusta morta dreta o caiguda;Cerca experimental de vesc"]
       ],
-      process: ["Com treballem", "Una campanya dissenyada al voltant de la pregunta ambiental", "Definim horari, sensors i metodologia segons el fenomen que s’ha d’observar.", "Planificació: objectiu, cartografia, permisos i condicionants ambientals.;Camp: captura tèrmica i RGB amb metadades i mínima pertorbació.;Anàlisi: georeferenciació, interpretació, limitacions i recomanacions."],
+      process: ["Com treballem", "Primer, una parcel·la de prova", "Hem assajat les anàlisis en color amb una sola ortofoto d’exemple. Encara cal mesurar-ne la fiabilitat local. Les proves de vesc i residus no van donar deteccions. Això no en demostra l’absència.", "Revisem la data, la resolució i les coordenades de la imatge.;Un tècnic examina els indicis i tria també zones sense marques.;Acordem com comprovar els encerts i les omissions abans d’ampliar l’estudi."],
       columns: [
-        ["Aplicacions", "Seguiment de fauna i hàbitats;Vigilància ambiental d’obres;Restauració i compensacions;Treballs forestals i masses d’aigua"],
-        ["Modalitats", "Diagnosi puntual;Campanya periòdica de seguiment;Suport urgent davant incidències;Línia forestal específica"],
-        ["Lliurables", "Informe tècnic i mapes tèrmics;Inventari de deteccions;Capes GIS i taules d’observacions;Comparatives i recomanacions"]
+        ["Aplicacions", "Seguiment de fauna;Vigilància d’obres i riberes;Restauració d’hàbitats;Planificació forestal"],
+        ["Modalitats", "Pilot amb la teva ortofoto;Captura tèrmica o en color;Inspecció puntual;Seguiment periòdic"],
+        ["Lliurables segons el projecte", "Mapa de zones de revisió;Fitxes amb imatges i observacions;Capes GeoJSON o GeoTIFF amb dades georeferenciades;Informe de resultats i limitacions"]
       ],
-      closing: "Observació prudent i traçable per reduir la incertesa abans d’actuar sobre el medi natural.",
-      cta: "Explica’ns el teu projecte"
+      closing: "Explica’ns què vols comprovar, en quina zona i si ja tens imatges. Podem començar per valorar una mostra.",
+      cta: "Consultar una zona d’estudi"
     }
   },
   en: {
@@ -103,24 +103,24 @@ const serviceCatalogTranslations = {
       cta: "Tell us about your project"
     },
     research: {
-      summary: "Explore our environmental service",
-      kicker: "Observation and management of the natural environment",
-      heading: "Thermal and spatial insight to guide field decisions",
-      intro: "We combine aerial thermography, RGB imagery and mapping to locate signs, prioritise inspections and document changes in wildlife, vegetation, water, restored areas and forest land.",
+      summary: "Explore services and pilot studies",
+      kicker: "Environment · Computer vision pilot",
+      heading: "Which areas need a closer look?",
+      intro: "A gap in a newly planted woodland could be a track or a patch where seedlings failed to take root. After the flight, we analyse a sample of the orthophoto and map areas for the field team to check.",
       areas: [
-        ["Wildlife and biodiversity", "Complementary observation across large or low-visibility areas.", "Detections and activity areas;Pre-work surveys;Support for counts and wildlife management"],
-        ["Environmental monitoring", "Early detection of anomalies and areas requiring field verification.", "Hot spots and incidents;Discharges and anomalies in water bodies;Inspection-priority maps"],
-        ["Habitats and restoration", "Comparable monitoring of changes in land and interventions.", "Revegetation and plant cover;Wetlands, riverbanks and degraded areas;Comparison between surveys"],
-        ["Forestry", "Spatial support for planning and documenting work in forest areas.", "Compartments, tracks and firebreaks;Clearing and silvicultural treatments;Treated areas and incidents"]
+        ["Wildlife and biodiversity", "We review thermal images and cross-check sightings by sector.", "Counts of animals observed;Checks for repeated sightings;Species identification only where the evidence allows"],
+        ["Environmental monitoring", "We test whether surface waste is visible at the available resolution.", "Possible waste piles;Scattered litter where detail permits;On-site checks of flagged areas"],
+        ["Habitats and restoration", "We classify visible land cover to guide sampling.", "Trees, shrubs and grasses;Bare soil and water;Comparisons across surveys at similar scales and times of year"],
+        ["Forest management", "We locate visible tree crowns and flag possible signs of decline.", "Approximate crown centres;Potential standing or fallen deadwood;Experimental screening for mistletoe"]
       ],
-      process: ["How we work", "A survey designed around the environmental question", "We define timing, sensors and methodology according to the phenomenon to be observed.", "Planning: objective, mapping, permits and environmental constraints.;Fieldwork: thermal and RGB capture with metadata and minimal disturbance.;Analysis: georeferencing, interpretation, limitations and recommendations."],
+      process: ["Our approach", "Start with a test plot", "We tested the colour image analyses on a single sample orthophoto. Local reliability still needs to be measured. The mistletoe and waste tests returned no detections. This does not rule out their presence.", "We check the image date, resolution and coordinates.;A specialist reviews flagged areas and selects unmarked areas too.;We agree how to verify findings and check for missed features before expanding the survey."],
       columns: [
-        ["Applications", "Wildlife and habitat monitoring;Environmental monitoring of works;Restoration and offsets;Forestry and water bodies"],
-        ["Service options", "One-off assessment;Periodic monitoring campaign;Urgent incident support;Dedicated forestry service"],
-        ["Deliverables", "Technical report and thermal maps;Detection inventory;GIS layers and observation tables;Comparisons and recommendations"]
+        ["Applications", "Wildlife monitoring;Construction sites and riverbanks;Habitat restoration;Forest planning"],
+        ["Service options", "Pilot with your orthophoto;Thermal or colour imagery;One-off inspection;Periodic monitoring"],
+        ["Project deliverables", "Map of areas to check;Observation sheets with images;GeoJSON or GeoTIFF layers from georeferenced data;Report on findings and limitations"]
       ],
-      closing: "Careful, traceable observation to reduce uncertainty before intervening in the natural environment.",
-      cta: "Tell us about your project"
+      closing: "Tell us what you want to check, where the site is and whether you already have imagery. We can start by assessing a sample.",
+      cta: "Discuss a survey area"
     }
   },
   fr: {
@@ -165,24 +165,24 @@ const serviceCatalogTranslations = {
       cta: "Parlez-nous de votre projet"
     },
     research: {
-      summary: "Découvrir le service environnemental",
-      kicker: "Observation et gestion du milieu naturel",
-      heading: "Une lecture thermique et spatiale pour guider les décisions de terrain",
-      intro: "Nous associons thermographie aérienne, imagerie RGB et cartographie pour localiser des indices, prioriser les inspections et documenter les changements concernant la faune, la végétation, l’eau, les zones restaurées et les surfaces forestières.",
+      summary: "Découvrir les services et les essais pilotes",
+      kicker: "Environnement · Vision par ordinateur en phase pilote",
+      heading: "Où aller vérifier en priorité ?",
+      intro: "Après un reboisement, une trouée peut correspondre à un chemin ou à une zone où les plants n’ont pas pris. Après le vol, nous analysons un extrait de l’orthophoto et cartographions les secteurs à vérifier sur le terrain.",
       areas: [
-        ["Faune et biodiversité", "Observation complémentaire dans les zones étendues ou peu visibles.", "Détections et zones d’activité;Prospection avant intervention;Appui aux comptages et à la gestion cynégétique"],
-        ["Surveillance environnementale", "Détection précoce des anomalies et des zones à vérifier.", "Points chauds et incidents;Rejets et anomalies dans les masses d’eau;Cartes de priorité d’inspection"],
-        ["Habitats et restauration", "Suivi comparable de l’évolution des terrains et des interventions.", "Revégétalisation et couverture végétale;Zones humides, berges et espaces dégradés;Comparaison entre campagnes"],
-        ["Gestion forestière", "Appui spatial pour planifier et documenter les travaux forestiers.", "Parcelles, pistes et pare-feu;Débroussaillement et traitements sylvicoles;Surfaces traitées et incidents"]
+        ["Faune et biodiversité", "Nous examinons les images thermiques et recoupons les observations par secteur.", "Comptage des animaux observés;Vérification des doublons possibles;Identification des espèces si les indices le permettent"],
+        ["Surveillance environnementale", "Nous évaluons si les déchets en surface se distinguent sur l’image.", "Amas potentiels de déchets;Déchets épars si la résolution le permet;Vérification des indices sur place"],
+        ["Habitats et restauration", "Nous classons les types de couverture du sol pour guider les relevés.", "Arbres, arbustes et végétation herbacée;Sol nu et eau;Comparaison à échelle et saison similaires"],
+        ["Gestion forestière", "Nous repérons les houppiers visibles et les signes possibles de dépérissement.", "Centres approximatifs des houppiers;Bois mort potentiel sur pied ou au sol;Recherche expérimentale de gui"]
       ],
-      process: ["Notre méthode", "Une campagne conçue autour de la question environnementale", "Nous définissons l’horaire, les capteurs et la méthode selon le phénomène à observer.", "Planification : objectif, cartographie, autorisations et contraintes environnementales.;Terrain : acquisition thermique et RGB avec métadonnées et perturbation minimale.;Analyse : géoréférencement, interprétation, limites et recommandations."],
+      process: ["Notre méthode", "D’abord, une parcelle test", "Nous avons testé les analyses en couleur sur une seule orthophoto. Leur fiabilité locale reste à mesurer. Les essais sur le gui et les déchets n’ont donné aucune détection, ce qui ne prouve pas leur absence.", "Nous vérifions la date, la résolution et les coordonnées de l’image.;Un spécialiste examine les indices et sélectionne aussi des zones sans signalement.;Nous convenons d’une méthode pour vérifier les résultats et les omissions avant d’étendre l’étude."],
       columns: [
-        ["Applications", "Suivi de la faune et des habitats;Surveillance environnementale des travaux;Restauration et mesures compensatoires;Travaux forestiers et masses d’eau"],
-        ["Modalités", "Diagnostic ponctuel;Campagne de suivi périodique;Appui urgent en cas d’incident;Service forestier spécifique"],
-        ["Livrables", "Rapport technique et cartes thermiques;Inventaire des détections;Couches SIG et tableaux d’observations;Comparaisons et recommandations"]
+        ["Applications", "Suivi de la faune;Surveillance des chantiers et des berges;Restauration des habitats;Planification forestière"],
+        ["Prestations", "Essai sur votre orthophoto;Prises de vues thermiques ou en couleur;Inspection ponctuelle;Suivi périodique"],
+        ["Livrables selon le projet", "Carte des zones à vérifier;Fiches avec images et observations;Couches GeoJSON ou GeoTIFF issues de données géoréférencées;Rapport sur les résultats et leurs limites"]
       ],
-      closing: "Une observation prudente et traçable pour réduire l’incertitude avant toute intervention sur le milieu naturel.",
-      cta: "Parlez-nous de votre projet"
+      closing: "Précisez le secteur, ce que vous souhaitez vérifier et les images dont vous disposez. Nous pouvons commencer par examiner un extrait.",
+      cta: "Parler de votre site"
     }
   },
   pt: {
@@ -227,24 +227,24 @@ const serviceCatalogTranslations = {
       cta: "Conte-nos sobre o seu projeto"
     },
     research: {
-      summary: "Conhecer o serviço ambiental",
-      kicker: "Observação e gestão do meio natural",
-      heading: "Leitura térmica e espacial para orientar decisões de campo",
-      intro: "Combinamos termografia aérea, imagem RGB e cartografia para localizar indícios, priorizar inspeções e documentar alterações na fauna, vegetação, água, zonas restauradas e superfícies florestais.",
+      summary: "Ver serviços e ensaios piloto",
+      kicker: "Ambiente · Visão computacional em fase piloto",
+      heading: "Que zonas convém verificar primeiro?",
+      intro: "Após uma reflorestação, uma clareira pode ser um caminho ou uma zona onde as plantas não enraizaram. Após o voo, analisamos uma amostra da ortofoto e preparamos um mapa para a equipa de campo verificar cada local.",
       areas: [
-        ["Fauna e biodiversidade", "Observação complementar em áreas extensas ou com visibilidade limitada.", "Deteções e zonas de atividade;Prospeção antes de intervenções;Apoio a censos e gestão cinegética"],
-        ["Vigilância ambiental", "Deteção precoce de anomalias e áreas que necessitam de verificação.", "Pontos quentes e incidências;Descargas e anomalias em massas de água;Mapas de prioridade de inspeção"],
-        ["Habitats e restauração", "Monitorização comparável da evolução dos terrenos e intervenções.", "Revegetação e cobertura vegetal;Zonas húmidas, margens e áreas degradadas;Comparação entre campanhas"],
-        ["Gestão florestal", "Apoio espacial para planear e documentar trabalhos florestais.", "Talhões, caminhos e corta-fogos;Desmatações e tratamentos silvícolas;Superfícies tratadas e incidências"]
+        ["Fauna e biodiversidade", "Revemos as imagens térmicas e cruzamos as observações por setor.", "Contagens de animais observados;Verificação de possíveis duplicações;Identificação de espécies apenas com evidência suficiente"],
+        ["Vigilância ambiental", "Avaliamos se a imagem permite distinguir resíduos à superfície.", "Possíveis acumulações de resíduos;Lixo disperso se houver detalhe suficiente;Verificação dos indícios no terreno"],
+        ["Habitats e recuperação", "Classificamos a cobertura do solo para orientar a amostragem.", "Árvores, arbustos e vegetação herbácea;Solo nu e água;Comparação de campanhas de escala e época semelhantes"],
+        ["Gestão florestal", "Localizamos copas visíveis e assinalamos possíveis sinais de declínio.", "Centros aproximados das copas;Possível madeira morta em pé ou caída;Pesquisa experimental de visco"]
       ],
-      process: ["Como trabalhamos", "Uma campanha concebida em torno da questão ambiental", "Definimos horário, sensores e metodologia de acordo com o fenómeno a observar.", "Planeamento: objetivo, cartografia, licenças e condicionantes ambientais.;Campo: aquisição térmica e RGB com metadados e perturbação mínima.;Análise: georreferenciação, interpretação, limitações e recomendações."],
+      process: ["Como trabalhamos", "Primeiro, uma parcela de ensaio", "Testámos as análises a cores numa única ortofoto de exemplo. Falta medir a fiabilidade local. Os ensaios de visco e resíduos não produziram deteções. Isto não prova a sua ausência.", "Verificamos a data, a resolução e as coordenadas da imagem.;Um técnico analisa os indícios e seleciona também áreas sem marcações.;Acordamos como verificar os resultados e as omissões antes de alargar o estudo."],
       columns: [
-        ["Aplicações", "Monitorização de fauna e habitats;Vigilância ambiental de obras;Restauração e compensações;Trabalhos florestais e massas de água"],
-        ["Modalidades", "Diagnóstico pontual;Campanha periódica de monitorização;Apoio urgente em incidências;Linha florestal específica"],
-        ["Entregáveis", "Relatório técnico e mapas térmicos;Inventário de deteções;Camadas SIG e tabelas de observações;Comparações e recomendações"]
+        ["Aplicações", "Monitorização da fauna;Vigilância de obras e margens;Recuperação de habitats;Planeamento florestal"],
+        ["Modalidades", "Ensaio com a sua ortofoto;Captação térmica ou a cores;Inspeção pontual;Monitorização periódica"],
+        ["Entregáveis consoante o projeto", "Mapa de zonas a verificar;Fichas com imagens e observações;Camadas GeoJSON ou GeoTIFF com dados georreferenciados;Relatório de resultados e limitações"]
       ],
-      closing: "Observação prudente e rastreável para reduzir a incerteza antes de atuar sobre o meio natural.",
-      cta: "Conte-nos sobre o seu projeto"
+      closing: "Indique o que pretende verificar, onde e se já dispõe de imagens. Podemos começar por avaliar uma amostra.",
+      cta: "Analisar uma área de estudo"
     }
   }
 };

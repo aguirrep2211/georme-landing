@@ -53,14 +53,14 @@ const translations = {
       },
       research: {
         title: "Medio ambiente y gestión del territorio",
-        text: "Termografía aérea, imagen RGB y cartografía para observar, diagnosticar y realizar seguimiento del medio natural.",
+        text: "Observamos fauna con cámara térmica y probamos el análisis de ortofotos para decidir qué zonas del monte o de una restauración conviene visitar primero.",
         tag1: "Fauna",
         tag2: "Vigilancia",
         tag3: "Hábitats",
         tag4: "Gestión forestal",
         tag5: "Humedales y riberas",
         tag6: "Apoyo ambiental a obras",
-        details: "Localizamos indicios y anomalías, priorizamos inspecciones y documentamos cambios en fauna, vegetación, masas de agua, zonas restauradas y áreas forestales."
+        details: "Tras una repoblación, un claro puede ser un camino o una zona donde las plantas no han arraigado. Analizamos una muestra de la ortofoto después del vuelo y preparamos un mapa para que el equipo de campo compruebe qué ocurre en cada punto."
       },
       geospatial: {
         title: "Consultoría GIS e inteligencia espacial",
@@ -171,14 +171,14 @@ const translations = {
       },
       research: {
         title: "Medi ambient i gestió del territori",
-        text: "Termografia aèria, imatge RGB i cartografia per observar, diagnosticar i fer seguiment del medi natural.",
+        text: "Observem fauna amb càmera tèrmica i provem l’anàlisi d’ortofotos per decidir quines zones del bosc o d’una restauració convé visitar primer.",
         tag1: "Fauna",
         tag2: "Vigilància",
         tag3: "Hàbitats",
         tag4: "Gestió forestal",
         tag5: "Aiguamolls i riberes",
         tag6: "Suport ambiental a obres",
-        details: "Localitzem indicis i anomalies, prioritzem inspeccions i documentem canvis en fauna, vegetació, masses d’aigua, zones restaurades i àrees forestals."
+        details: "Després d’una repoblació, una clariana pot ser un camí o una zona on les plantes no han arrelat. Analitzem una mostra de l’ortofoto després del vol i preparem un mapa perquè l’equip de camp comprovi què passa a cada punt."
       },
       geospatial: {
         title: "Consultoria GIS i intel·ligència espacial",
@@ -338,14 +338,14 @@ const translations = {
       },
       research: {
         title: "Environment and land management",
-        text: "Aerial thermography, RGB imagery and mapping to observe, diagnose and monitor the natural environment.",
+        text: "We observe wildlife with thermal cameras and are testing aerial image analysis to help field teams decide where to look first in forests and restoration sites.",
         tag1: "Wildlife",
         tag2: "Monitoring",
         tag3: "Habitats",
         tag4: "Forestry",
         tag5: "Wetlands and riverbanks",
         tag6: "Environmental support for works",
-        details: "We locate signs and anomalies, prioritise inspections and document changes in wildlife, vegetation, water bodies, restored sites and forest areas."
+        details: "A gap in a newly planted woodland could be a track or a patch where seedlings failed to take root. After the flight, we analyse a sample of the orthophoto and map areas for the field team to check."
       },
       geospatial: {
         title: "GIS consulting and spatial intelligence",
@@ -505,14 +505,14 @@ const translations = {
       },
       research: {
         title: "Environnement et gestion du territoire",
-        text: "Thermographie aérienne, imagerie RGB et cartographie pour observer, diagnostiquer et suivre le milieu naturel.",
+        text: "Nous observons la faune par imagerie thermique et testons l’analyse d’orthophotos pour cibler les visites en forêt et sur les sites en cours de restauration.",
         tag1: "Faune",
         tag2: "Surveillance",
         tag3: "Habitats",
         tag4: "Gestion forestière",
         tag5: "Zones humides et berges",
         tag6: "Appui environnemental aux travaux",
-        details: "Nous localisons les indices et anomalies, priorisons les inspections et documentons les changements concernant la faune, la végétation, les masses d’eau, les sites restaurés et les zones forestières."
+        details: "Après un reboisement, une trouée peut correspondre à un chemin ou à une zone où les plants n’ont pas pris. Après le vol, nous analysons un extrait de l’orthophoto et cartographions les secteurs à vérifier sur le terrain."
       },
       geospatial: {
         title: "Conseil SIG et intelligence spatiale",
@@ -672,14 +672,14 @@ const translations = {
       },
       research: {
         title: "Ambiente e gestão do território",
-        text: "Termografia aérea, imagem RGB e cartografia para observar, diagnosticar e acompanhar o meio natural.",
+        text: "Observamos fauna com câmaras térmicas e testamos a análise de ortofotos para decidir que zonas da floresta ou de uma área em recuperação visitar primeiro.",
         tag1: "Fauna",
         tag2: "Vigilância",
         tag3: "Habitats",
         tag4: "Gestão florestal",
         tag5: "Zonas húmidas e margens",
         tag6: "Apoio ambiental a obras",
-        details: "Localizamos indícios e anomalias, priorizamos inspeções e documentamos alterações na fauna, vegetação, massas de água, zonas restauradas e áreas florestais."
+        details: "Após uma reflorestação, uma clareira pode ser um caminho ou uma zona onde as plantas não enraizaram. Após o voo, analisamos uma amostra da ortofoto e preparamos um mapa para a equipa de campo verificar cada local."
       },
       geospatial: {
         title: "Consultoria SIG e inteligência espacial",
